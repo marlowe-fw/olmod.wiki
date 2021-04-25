@@ -3,7 +3,7 @@ This guide explains how you can run Overload and olmod game code in debug mode b
 
 ## TL;DR
 - Backup mono.dll under Overload\Overload_Data\Mono\EmbedRuntime. Download the debug version of mono.dll and copy it to Overload\Overload_Data\Mono\EmbedRuntime.
-- Get (dnSpy)[https://github.com/dnSpy/dnSpy/releases] and run it
+- Get [dnSpy](https://github.com/dnSpy/dnSpy/releases) and run it
 - Add the executable and assemblies to the dnSpy Assemblies Explorer (left pane) in dnSpy. 
   - For debugging olmod, this would be your debug build of olmod.exe and GameMod.dll alongside Overload\Overload_Data\Managed\Assembly-CSharp.dll. 
   - If you are after the unmodified code, add instead Overload.exe and Assembly-CSharp.dll. 
